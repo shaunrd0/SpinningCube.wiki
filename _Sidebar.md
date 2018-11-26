@@ -1,3 +1,10 @@
+SpinningCube documentation
+***
+
+[Home](https://github.com/shaunrd0/SpinningCube/wiki)
+
 Build Process
 ***
-[1. Setting up the required Android SDK Tools](https://github.com/shaunrd0/SpinningCube/wiki/2.-Setting-up-the-required-Android-SDK-Tools)
+[1. Setting up the required Android SDK Tools](https://github.com/shaunrd0/SpinningCube/wiki/Setting-up-the-required-Android-SDK-Tools)
+
+[2. Preparing and building to your Android device](https://github.com/shaunrd0/SpinningCube/wiki/Preparing-and-building-to-your-Android-device)
