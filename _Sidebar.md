@@ -1,9 +1,9 @@
-SpinningCube documentation
+SpinningCube Wiki
 ***
 
 [Home](https://github.com/shaunrd0/SpinningCube/wiki)
 
-Build Process
+Unity .apk Build Process
 ***
 [1. Setting up the required Android SDK Tools](https://github.com/shaunrd0/SpinningCube/wiki/Setting-up-the-required-Android-SDK-Tools)
 
